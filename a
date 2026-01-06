@@ -1,0 +1,59 @@
+# a = 7
+# print(type(a))
+
+# b = "python"
+# print(type(b))
+
+# c = [1, 2, 3]
+# print(type(c))
+
+# def add(a,b):
+#     return a + b
+
+# result = add(3,4)
+# print(result)
+
+# def hello(name):
+#     print(f'{name}님, 반갑습니다!')
+
+# hello('문수')
+
+# def check_even(n):
+#     if n % 2 != 0:
+#         return  # 짝수가 아니면 종료
+#     print("짝수입니다.")
+
+# check_even(6)
+
+# def calc(x, y):
+#     return x + y, x * y
+
+# sum_val, mul_val = calc(2, 3)
+# print(sum_val, mul_val)
+
+# def check_even(num):
+#     if num % 2 == 0:
+#         return "짝수입니다."
+#     else:
+#         return "홀수입니다."
+
+# print(check_even(8))
+# print(check_even(13))
+
+
+def check_and_run(asd, func): # Ture, say_hello
+    if asd: # True일때만 실행
+        print("조건이 참입니다. 함수를 실행합니다.")
+        func()
+    else:
+        print("조건이 거짓입니다. 함수를 실행하지 않습니다.")
+
+def say_hello():
+    print("안녕하세요!")
+
+def say_goodbye():
+    print("안녕히 가세요!")
+
+# 실행
+# check_and_run(True, say_hello)     
+check_and_run(False, say_goodbye)  
